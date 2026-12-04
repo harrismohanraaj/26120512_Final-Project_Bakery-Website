@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Sri Krishna Sweets &amp; Snacks, Kovilambakkam</title>
+<meta name="description" content="Contact and visit Sri Krishna Sweets & Snacks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="index.html">Sri Krishna Sweets &amp; Snacks<small>KOVILAMBAKKAM, CHENNAI</small></a>
+<button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+<nav><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="products.html">Our Sweets &amp; Snacks</a></li><li><a href="contact.html" class=active>Contact</a></li></ul></nav></div></header>
+<div class="page-title"><div class="container"><h1>Contact &amp; Visit Us</h1></div></div>
+<section><div class="container two">
+<div>
+<h2>Send an Enquiry</h2>
+<form id="enquiry">
+<label for="name">Your Name</label><input id="name" name="name" required>
+<label for="phone">Phone Number</label><input id="phone" name="phone" type="tel" pattern="[0-9+ ]{10,15}" title="Enter a valid phone number" required>
+<label for="type">Enquiry Type</label>
+<select id="type" name="type"><option>General enquiry</option><option>Festival sweet box</option><option>Bulk / function order</option><option>Bakery order</option></select>
+<label for="date">Date Needed (optional)</label><input id="date" name="date" type="date">
+<label for="message">Message</label><textarea id="message" name="message" rows="4" required></textarea>
+<p><button class="btn" type="submit">Send Enquiry</button></p>
+</form>
+<div class="note" id="note" role="status"></div>
+</div>
+<div>
+<h2>Find Us</h2>
+<div class="card">
+<p>📍 <strong>Sri Krishna Sweets &amp; Snacks</strong><br>Kovilambakkam, Chennai, Tamil Nadu</p>
+<p><a class="btn" data-phone href="#"></a> <a class="btn" data-whatsapp href="#">💬 WhatsApp</a></p>
+<h3>Opening Hours</h3>
+<table class="hours"><tr><td>Mon &ndash; Sun</td><td>Please call or visit for timings</td></tr></table>
+</div>
+<iframe class="map" style="margin-top:1rem" loading="lazy" title="Map of Kovilambakkam, Chennai" src="https://www.google.com/maps?q=Sri+Krishna+Sweets+Kovilambakkam+Chennai&output=embed"></iframe>
+</div>
+</div></section>
+<footer><div class="container">
+<p><strong>Sri Krishna Sweets &amp; Snacks</strong> &middot; Kovilambakkam, Chennai, Tamil Nadu</p>
+<p>&copy; <span class="year"></span> Sri Krishna Sweets &amp; Snacks. Student project website built for a local business.</p>
+</div></footer>
+<script src="script.js"></script>
+</body></html>
